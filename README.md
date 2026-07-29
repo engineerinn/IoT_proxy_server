@@ -51,7 +51,7 @@ Every step is mirrored to `./log/logging.log` via `log4js` and to stdout with a 
 
 ## Why this exists (the niche)
 
-oneM2M is a standards-body IoT protocol used heavily in Korean and Japanese research deployments (Mobius is KETI's reference implementation of it). Its notification envelopes are deeply nested (`m2m:sgn.m2m:nev.m2m:rep.m2m:fcnt.<field>`) and are not something a typical web dashboard wants to parse directly. This wrapper is the thin adapter that lets a plain `socket.io` dashboard talk to a oneM2M backend without either side having to know about the other's shape — the dashboard sees named measurement events, and the oneM2M server sees a well-behaved subscriber and command source.
+oneM2M is a standards-body IoT protocol used heavily in Korean research deployments (Mobius is KETI's reference implementation of it). Its notification envelopes are deeply nested (`m2m:sgn.m2m:nev.m2m:rep.m2m:fcnt.<field>`) and are not something a typical web dashboard wants to parse directly. This wrapper is the thin adapter that lets a plain `socket.io` dashboard talk to a oneM2M backend without either side having to know about the other's shape — the dashboard sees named measurement events, and the oneM2M server sees a well-behaved subscriber and command source.
 
 ## Running it
 
